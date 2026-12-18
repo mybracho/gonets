@@ -1,0 +1,4 @@
+build/
+*.cfe
+*.log
+.vscode/

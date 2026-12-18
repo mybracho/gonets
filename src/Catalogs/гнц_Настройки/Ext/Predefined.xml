@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.21">
+	<Item id="4a23ad1d-42bd-4585-beab-4fcbc98d4177">
+		<Name>Основные</Name>
+		<Code/>
+		<Description>Основные</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

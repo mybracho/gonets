@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="Catalog.гнц_Настройки" id="78a4284d-6708-4d54-95c3-fd10b678458f" configVersion="cc6b801acc1a89b793caa1c1a1f1c7953d510d34">
+			<Metadata name="Catalog.гнц_Настройки.Attribute.МаксимальноеВремяВыполненияМинут" id="314bd91e-3738-4b8b-809f-d6a2303df9a9"/>
+			<Metadata name="Catalog.гнц_Настройки.Attribute.СрокХраненияДней" id="37732558-46b1-4e0c-bae8-2e8f1c165940"/>
+			<Metadata name="Catalog.гнц_Настройки.Attribute.КоличествоОдновременныхЗаданий" id="8833f213-9830-4223-ba7c-72445a34d45f"/>
+		</Metadata>
+		<Metadata name="Catalog.гнц_Настройки.ObjectModule" id="78a4284d-6708-4d54-95c3-fd10b678458f.0" configVersion="0fdbe115ecb570f3d82bd6405daa03b0a178eacf"/>
+		<Metadata name="Catalog.гнц_Настройки.Predefined" id="78a4284d-6708-4d54-95c3-fd10b678458f.1c" configVersion="fa729b882871d1e52a742fd8363257d0a2b9b0f4"/>
+		<Metadata name="CommonModule.гнц_ВыполнениеЗаданий" id="4c37ac58-7f37-4c7a-840d-f0562e21db12" configVersion="57a617d556b4e3a30a8cf6c89e968b32fb228a59"/>
+		<Metadata name="CommonModule.гнц_ВыполнениеЗаданий.Module" id="4c37ac58-7f37-4c7a-840d-f0562e21db12.0" configVersion="cc4b9b2dc72927b1d68c2b506b961703464f4db5"/>
+		<Metadata name="CommonModule.гнц_ОчередьЗаданий" id="a8081c44-48b6-4761-82b8-a491db2c8731" configVersion="d3943ff25fcfc5a2e1a38a83004a2c15a34cc54d"/>
+		<Metadata name="CommonModule.гнц_ОчередьЗаданий.Module" id="a8081c44-48b6-4761-82b8-a491db2c8731.0" configVersion="068551f25ecee78cbb162d0b28bf10d04f31cdcf"/>
+		<Metadata name="CommonModule.гнц_ПреобразованиеДанных" id="d0e1ebb1-99d0-4fb1-8cbb-fe294ed6f9aa" configVersion="e7823014f40544a8088a068a1f6d9843e2c271ec"/>
+		<Metadata name="CommonModule.гнц_ПреобразованиеДанных.Module" id="d0e1ebb1-99d0-4fb1-8cbb-fe294ed6f9aa.0" configVersion="dfd14deeac4dd26d97dcf78e3138385f8cd67f60"/>
+		<Metadata name="Configuration.Гонец" id="04bc58d6-8062-4ab5-8beb-1d8d26378f59" configVersion="6a0cb7d665c42df0be737a23f340fab983164d24"/>
+		<Metadata name="Enum.гнц_ВидыЗаданий" id="0ecc012a-55ef-41cc-a72a-08d7780abdc4" configVersion="1640d0788488f9ab52626c00db08c58f2bc21949">
+			<Metadata name="Enum.гнц_ВидыЗаданий.EnumValue.Запрос" id="0261846e-a290-4e13-bf15-3ee0f9c7a136"/>
+			<Metadata name="Enum.гнц_ВидыЗаданий.EnumValue.Обработка" id="6ed43c37-b2f4-4d35-870a-b543550b5b07"/>
+			<Metadata name="Enum.гнц_ВидыЗаданий.EnumValue.Код" id="b0f85715-4b09-4cac-ae12-0c028883b822"/>
+		</Metadata>
+		<Metadata name="Enum.гнц_ВидыЗаданий.ManagerModule" id="0ecc012a-55ef-41cc-a72a-08d7780abdc4.0" configVersion="20b44cf9238bfd1d8ce84c13502c910f5b8cbbbd"/>
+		<Metadata name="Enum.гнц_СтатусыЗаданий" id="f928ae5f-65ce-47af-8f76-cec411c3a784" configVersion="c5a134cec634c54cf4eb1e7f896b26083c483f75">
+			<Metadata name="Enum.гнц_СтатусыЗаданий.EnumValue.Отменено" id="0505fd0f-681f-47d5-82c6-c43a3e5a5f5e"/>
+			<Metadata name="Enum.гнц_СтатусыЗаданий.EnumValue.Ошибка" id="4047e86d-be63-4f38-a376-781f6cec8e5c"/>
+			<Metadata name="Enum.гнц_СтатусыЗаданий.EnumValue.Выполнено" id="59c88fea-1278-4a5d-be48-37cf3f86613f"/>
+			<Metadata name="Enum.гнц_СтатусыЗаданий.EnumValue.Новое" id="64f47d7c-91d4-4019-a7b9-da5919d572f1"/>
+			<Metadata name="Enum.гнц_СтатусыЗаданий.EnumValue.Выполняется" id="7b676cbe-e9f5-40b3-88c2-320396458624"/>
+		</Metadata>
+		<Metadata name="Enum.гнц_СтатусыЗаданий.ManagerModule" id="f928ae5f-65ce-47af-8f76-cec411c3a784.0" configVersion="a9f96b319faa4e1007cbb59fb2d9878ef7550c8d"/>
+		<Metadata name="Enum.гнц_ФорматыРезультата" id="93b7523a-f7cd-403b-9819-bc5f0e229d91" configVersion="ea76251cbaf440630b0941f339472af869914bc2">
+			<Metadata name="Enum.гнц_ФорматыРезультата.EnumValue.XLSX" id="4f36a51e-a6ac-44b7-843c-72a67f1874f4"/>
+			<Metadata name="Enum.гнц_ФорматыРезультата.EnumValue.JSON" id="6f94c8f5-0484-48ba-83d9-bd1b7b59f2b9"/>
+		</Metadata>
+		<Metadata name="Enum.гнц_ФорматыРезультата.ManagerModule" id="93b7523a-f7cd-403b-9819-bc5f0e229d91.0" configVersion="5eb5b395c45d2a8c016a96e72c273ea4b91250c8"/>
+		<Metadata name="HTTPService.гнц_Задания" id="4a892eee-e808-4a5c-8e88-269839ede342" configVersion="37bf4346a5c58618e179bbf30820f83c28e1fc63">
+			<Metadata name="HTTPService.гнц_Задания.URLTemplate.Задание.Method.Отменить" id="09cc8513-7638-4301-93d9-c39677ef295b"/>
+			<Metadata name="HTTPService.гнц_Задания.URLTemplate.Задания.Method.Поставить" id="21275861-09a3-4c53-a1c5-efafebe3977e"/>
+			<Metadata name="HTTPService.гнц_Задания.URLTemplate.Задание.Method.Состояние" id="4afe5b28-ce86-4b6c-af8d-8e676a2768a0"/>
+			<Metadata name="HTTPService.гнц_Задания.URLTemplate.Задания.Method.Список" id="bca1dc42-e01f-4c0d-b932-f5ea81072a94"/>
+			<Metadata name="HTTPService.гнц_Задания.URLTemplate.Задания" id="cf62eba9-b63d-49ef-83ce-115d11449d96"/>
+			<Metadata name="HTTPService.гнц_Задания.URLTemplate.Задание" id="d4d39ada-8280-4c05-8d15-71c7c16f5a61"/>
+		</Metadata>
+		<Metadata name="HTTPService.гнц_Задания.Module" id="4a892eee-e808-4a5c-8e88-269839ede342.0" configVersion="3cb0a79bf7503424ec130afdf4d336a6f1099511"/>
+		<Metadata name="InformationRegister.гнц_Задания" id="568fd7c9-351d-4192-bfdb-0f855f6b80fc" configVersion="c3c4d5871f502cf03006e6c6fffaa5b5b124397a">
+			<Metadata name="InformationRegister.гнц_Задания.Resource.Откатить" id="0b3b0828-d0e0-4b2c-9838-d394807b34d3"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ВыводитьПредставления" id="0f2ef558-bac8-4d61-9402-71e2dab64461"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ДатаНачала" id="1373080a-0a9b-4141-b172-934294811ec2"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ИдентификаторФоновогоЗадания" id="237983a0-9aed-4280-abaa-0ed6c729f473"/>
+			<Metadata name="InformationRegister.гнц_Задания.Attribute.ДатаПостановки" id="2c8c7bb2-67cd-406c-a9f4-bf31c701e91f"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ФорматРезультата" id="35126f31-1b35-4be5-af94-f5561826b37f"/>
+			<Metadata name="InformationRegister.гнц_Задания.Attribute.Статус" id="35938990-a18c-46b5-837c-db18d3e308e8"/>
+			<Metadata name="InformationRegister.гнц_Задания.Dimension.Тикет" id="38f9917b-1be8-41a2-9eb5-0c4b08802b07"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ДатаОкончания" id="631da35d-cf53-4302-a147-c8de4039bdf3"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.Сообщения" id="64836313-1e3f-4c60-a88b-3e809a1b48ff"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ВидЗадания" id="793cb638-3503-49a5-b497-db01e1348a6b"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ТекстОшибки" id="8c071536-82da-4b95-8a44-cefafbe45524"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.Отправитель" id="af941389-63a9-46f7-be0b-3f101c11dfa6"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.ТелоЗадания" id="cd1e5958-0471-4091-980e-ed29d9406ce3"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.РазмерРезультата" id="ceb3d0bb-e888-45e4-afbc-29755387693b"/>
+			<Metadata name="InformationRegister.гнц_Задания.Resource.Результат" id="faefc41d-80e5-47e3-b100-d55fd7010e57"/>
+		</Metadata>
+		<Metadata name="InformationRegister.гнц_Задания.Form.ФормаЗаписи" id="177cb01f-1a03-4740-9562-fc5eaeae1e40" configVersion="5f975bc2a51fcee55e81439f9d6800c2334e361c"/>
+		<Metadata name="InformationRegister.гнц_Задания.Form.ФормаЗаписи.Form" id="177cb01f-1a03-4740-9562-fc5eaeae1e40.0" configVersion="43085b937f17da89d04f7054f53afa4373289128"/>
+		<Metadata name="InformationRegister.гнц_Задания.RecordSetModule" id="568fd7c9-351d-4192-bfdb-0f855f6b80fc.1" configVersion="bb928f58de3a35fce77321096b58b0fcbc206a1f"/>
+		<Metadata name="Language.Русский" id="a57305d5-6a26-4421-a173-8eeb09c3a8d1" configVersion="1c92fb0f0a9b258013f5518928d57f5623fac213"/>
+		<Metadata name="Role.гнц_ОтправкаЗаданий" id="5c9bf097-974a-45b3-9d5c-43d9a61b4a66" configVersion="0837cb23439f898b73776046efab5ff57bce4e6e"/>
+		<Metadata name="Role.гнц_ОтправкаЗаданий.Rights" id="5c9bf097-974a-45b3-9d5c-43d9a61b4a66.0" configVersion="3d2f2138a8364a6e3c076124423e01e6a35bbf6a"/>
+		<Metadata name="ScheduledJob.гнц_ДиспетчерЗаданий" id="ec80d0bf-beba-4ec5-a6b7-efe7d8faaf1b" configVersion="65cb7b19fede0a0dc21bbdc215f169907290ed23"/>
+		<Metadata name="ScheduledJob.гнц_ДиспетчерЗаданий.Schedule" id="ec80d0bf-beba-4ec5-a6b7-efe7d8faaf1b.0" configVersion="7f7d08503c80275370317b0093b399f27b98fd84"/>
+		<Metadata name="Subsystem.гнц_Гонец" id="d19dc297-438a-4ab3-83e5-56f1627ebe94" configVersion="2d93826fb3d94ad1bfcf94f24e12f919e458ea4e"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
